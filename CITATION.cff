@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite both the software itself and the paper
+  it implements.
+title: FFzero-local-learning
+abstract: >-
+  Implementation code for local learning rules for stable backpropagation-free
+  neural network training towards physical learning: forward-forward and
+  direction-descent training of MLPs, CNNs, ResNets and Transformers, the
+  comparison baselines, and the scripts that draw every data figure in the
+  paper.
+type: software
+license: MIT
+repository-code: https://github.com/mmc-group/FFzero-local-learning
+authors:
+  - family-names: Guo
+    given-names: Yaqi
+  - family-names: Braun
+    given-names: Fabian
+  - family-names: Ketelaar
+    given-names: Bastiaan
+  - family-names: Tan
+    given-names: Stephanie
+  - family-names: Norte
+    given-names: Richard
+  - family-names: Kumar
+    given-names: Siddhant
+keywords:
+  - local learning
+  - forward-forward
+  - backpropagation-free training
+  - physical learning
+  - optical neural networks
+preferred-citation:
+  type: article
+  title: >-
+    Local learning for stable backpropagation-free neural network training
+    towards physical learning
+  year: 2026
+  journal: arXiv
+  url: https://arxiv.org/abs/2603.24790
+  identifiers:
+    - type: other
+      value: arXiv:2603.24790
+      description: arXiv preprint identifier
+  authors:
+    - family-names: Guo
+      given-names: Yaqi
+    - family-names: Braun
+      given-names: Fabian
+    - family-names: Ketelaar
+      given-names: Bastiaan
+    - family-names: Tan
+      given-names: Stephanie
+    - family-names: Norte
+      given-names: Richard
+    - family-names: Kumar
+      given-names: Siddhant
